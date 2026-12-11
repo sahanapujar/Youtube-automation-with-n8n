@@ -1,6 +1,6 @@
 # Daily Digest Automation
 
-My YouTube Watch Later list kept growing, but I never had time to watch it. Now I add videos to a playlist, and every morning I wake up to a short digest of each one. I don't have to do anything by hand.
+My YouTube Watch Later list kept growing, but I never had time to watch it. Now I add videos to a playlist, and every morning I wake up to a short digest of each one. I don't have to do anything manually, except for saving the video.
 
 ## How it works
 
